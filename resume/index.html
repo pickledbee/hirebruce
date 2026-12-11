@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruce Bowers resume</title>
+<meta name="description" content="Bruce Bowers directs modern AI tools to build real websites, web apps, Google Sheets workflows, professional PDFs and narrated videos. Green Bay / Hobart, WI and remote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--soft:light-dark(#f2f5ff,#111629);--card:light-dark(#ffffff,#141a30);--ink:light-dark(#0f1424,#eef1fb);--mute:light-dark(#3f4760,#b7bfd6);--line:light-dark(#dde3f3,#263052);--blue:light-dark(#1240e0,#7d9bff);--bluebg:#1240e0;--pale:light-dark(#e6ecff,#1a2348)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:var(--blue)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.5vw,19px);max-width:64ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--bluebg);background:var(--bluebg);color:#fff;cursor:pointer;font-family:inherit}
+.btn:hover{background:#0b2fb0;border-color:#0b2fb0}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--soft)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.frame{background:#1b2238;border-radius:12px;padding:0 0 0;overflow:hidden;box-shadow:0 18px 40px -18px rgba(10,20,60,.45)}
+.frame .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#1b2238}
+.frame .bar i{width:10px;height:10px;border-radius:50%;background:#58627e;display:block}
+.frame .bar span{margin-left:10px;font-size:12px;color:#c9d0e6;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frame img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font:700 19px "Space Grotesk",sans-serif}
+.brand small{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.mark{width:40px;height:40px;border-radius:10px;background:var(--bluebg);display:grid;place-items:center;flex:none}
+.nl{display:flex;gap:2px;margin-left:auto}
+.nl a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px}
+.nl a:hover{background:var(--soft)}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:900px){.nl{display:none}nav .btn{margin-left:auto}}
+@media(max-width:420px){.brand small{display:none}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span><b>Bruce Bowers</b><small>Resume and proof of work</small></span>
+    </a>
+    <div class="nl">
+      <a href="#what-i-do">What I do</a>
+      <a href="#examples">13 real projects</a>
+      <a href="#how-i-work">Straight talk</a>
+      <a href="#background">Background</a>
+    </div>
+    <a class="btn" href="#contact">Contact Bruce</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--soft)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,72px);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--ink)}
+.avail i{width:10px;height:10px;border-radius:50%;background:#16a34a;flex:none}
+.hero h1{font-size:clamp(38px,5.4vw,60px);margin-top:22px}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .lead{color:var(--mute)}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stats b{display:block;font:700 clamp(26px,3vw,34px)/1 "Space Grotesk",sans-serif;color:var(--blue)}
+.stats span{display:block;font-size:14px;font-weight:600;margin-top:8px;line-height:1.35}
+.collage{position:relative;aspect-ratio:1/.86}
+.collage .frame{position:absolute}
+.c1{left:0;top:0;width:78%}
+.c2{right:0;top:30%;width:66%}
+.c3{left:6%;bottom:0;width:58%}
+.ph{position:absolute;right:2%;bottom:-2%;width:23%;background:#1b2238;border-radius:22px;padding:7px;box-shadow:0 18px 40px -16px rgba(10,20,60,.5)}
+.ph img{border-radius:16px;aspect-ratio:9/19;object-fit:cover;object-position:top;width:100%;background:#fff}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.collage{max-width:620px;width:100%;margin:0 auto}}
+@media(max-width:460px){.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="avail"><i></i>Green Bay / Hobart, WI and remote · Open to full-time, part-time, embedded and contract roles</span>
+      <h1>AI-powered operations and <em>digital builder</em>.</h1>
+      <p class="lead">I'm Bruce Bowers. I direct modern AI tools to build real, working websites, simple web apps, Google Sheets workflows, professional PDFs and narrated videos. I pair that speed with more than 22 years of teaching, clear communication and small-business reliability.</p>
+      <div class="row">
+        <a class="btn" href="#examples">See 13 real projects</a>
+        <a class="btn ghost" href="#contact">Start a conversation</a>
+        <button class="btn ghost" type="button" id="printBtn" hidden>Save as PDF resume</button>
+      </div>
+      <div class="stats">
+        <div><b>13+</b><span>websites, apps and tools shipped</span></div>
+        <div><b>22+ yrs</b><span>teaching and running a studio</span></div>
+        <div><b>9,000+</b><span>students served by the nonprofit I build for</span></div>
+      </div>
+    </div>
+    <div class="collage" aria-label="Screenshots of three websites and a phone app Bruce built">
+      <div class="frame c1"><div class="bar"><i></i><i></i><i></i><span>covenantlifeopc.com</span></div><img src="images/covenantlife.jpg" alt="Covenant Life Presbyterian Church website"></div>
+      <div class="frame c2"><div class="bar"><i></i><i></i><i></i><span>greenbayautism.com</span></div><img src="images/greenbayautism.jpg" alt="Green Bay Autism Respite Care website"></div>
+      <div class="frame c3"><div class="bar"><i></i><i></i><i></i><span>tryquoteready.com</span></div><img src="images/quoteready.jpg" alt="QuoteReady instant price calculator"></div>
+      <div class="ph"><img src="images/lostpetkit-phone.jpg" alt="Lost Pet Kit on a phone"></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:40px}
+.caps article{border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--card)}
+.caps .ic{width:52px;height:52px;border-radius:12px;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin-bottom:18px}
+.caps h3{font-size:21px}
+.caps p{color:var(--mute);margin:10px 0 0;font-size:16px}
+</style>
+<section class="band" id="what-i-do">
+  <div class="wrap">
+    <h2>Practical systems I can build for your team</h2>
+    <p class="lead">Finished websites, everyday tools and spreadsheet workflows that remove daily friction for your staff and customers, delivered fast without agency overhead.</p>
+    <div class="caps" id="caps"></div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--soft)}
+.whead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--bluebg);border-color:var(--bluebg);color:#fff}
+.filters button span{opacity:.7;margin-left:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:24px;margin-top:32px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.proj:hover{transform:translateY(-3px);box-shadow:0 20px 40px -22px rgba(10,20,60,.45)}
+.proj .frame{border-radius:0;box-shadow:none}
+.proj .bar .live{margin-left:auto;font-size:11px;font-weight:700;color:#7ee2a0;letter-spacing:.02em}
+.pb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.cat{font-size:13px;font-weight:700;color:var(--blue)}
+.proj h3{font-size:22px;margin-top:6px}
+.proj p{color:var(--mute);font-size:15.5px;margin:10px 0 0;flex:1}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.acts button,.acts a{font:700 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;display:inline-flex;align-items:center;cursor:pointer;text-decoration:none}
+.acts button{background:var(--pale);color:var(--blue);border:0}
+.acts a{border:1.5px solid var(--line);color:var(--ink);background:transparent}
+.acts a:hover{border-color:var(--blue)}
+.shotnote{font-size:13px;color:var(--mute);margin-top:22px}
+</style>
+<section class="band work" id="examples">
+  <div class="wrap">
+    <div class="whead">
+      <div>
+        <h2>13 real websites, apps and tools I've built</h2>
+        <p class="lead">Working sites for churches, nonprofits and small businesses, plus my own products. Open any project for the full story.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="shotnote">Screenshots show the first screen of each site on a computer.</p>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;margin-top:40px}
+.two article{border-radius:18px;padding:30px;border:1px solid var(--line)}
+.two .yes{background:var(--card);border:2px solid var(--blue)}
+.two .no{background:var(--soft)}
+.two h3{font-size:23px}
+.two ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:16px}
+.two li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;font-size:16.5px}
+.two li::before{content:"";width:24px;height:24px;border-radius:50%;margin-top:2px;background:var(--pale) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231240e0' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.two .no li::before{background:var(--line) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12h10' stroke='%233f4760' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.two li b{color:var(--ink)}
+.two li span{color:var(--mute)}
+</style>
+<section class="band" id="how-i-work">
+  <div class="wrap">
+    <h2>Straight talk: how I work, and what I'm not</h2>
+    <p class="lead">Especially when we're introduced through a mutual friend, I want you to know exactly what I bring and where my limits are before we ever shake hands.</p>
+    <div class="two">
+      <article class="yes">
+        <h3>What you get when you hire me</h3>
+        <ul>
+          <li><span><b>Real, working deliverables built with AI.</b> Practical websites, internal tools, spreadsheet trackers, intake forms, print-ready PDFs and narrated explainer videos.</span></li>
+          <li><span><b>Messy workflows turned into simple tools.</b> I test everything like a normal person, so everyday employees and customers can actually use it.</span></li>
+          <li><span><b>Plain-English training and documentation.</b> Clear guides, walkthroughs and patient onboarding with no tech jargon.</span></li>
+          <li><span><b>More than 22 years of showing up prepared.</b> Dependable follow-through, clear communication and finishing what I start.</span></li>
+        </ul>
+      </article>
+      <article class="no">
+        <h3>Clear expectations up front</h3>
+        <ul>
+          <li><span><b>I don't write code by hand.</b> Everything technical I build is made by directing modern AI tools, and I test and finish every piece myself.</span></li>
+          <li><span><b>Not an IT help desk or enterprise engineer.</b> I'm not a network administrator, server technician or traditional software engineer.</span></li>
+          <li><span><b>No overpromising.</b> If a project needs custom backend programming beyond what AI tools can reliably build and verify, I'll tell you right away.</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.bg{background:var(--soft)}
+.bg .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.bg p{color:var(--mute);margin:18px 0 0}
+.bg p b{color:var(--ink)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 26px}
+.tl li::before{content:"";position:absolute;left:-10px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--bluebg);border:3px solid var(--soft)}
+.tl li.old::before{background:#8a93ad}
+.tl small{display:block;font-size:13.5px;font-weight:700;color:var(--blue)}
+.tl h3{font-size:20px;margin-top:4px}
+.tl p{margin:6px 0 0;font-size:16px}
+@media(max-width:860px){.bg .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bg" id="background">
+  <div class="wrap">
+    <div>
+      <h2>Real-world experience and reliability</h2>
+      <p>For more than 22 years I've run a private Suzuki violin studio in the Green Bay area. That taught me patience, clear step-by-step communication, parent and client relationships, and showing up prepared every week.</p>
+      <p>Alongside 47 years of orchestral violin playing, including concertmaster, assistant concertmaster and principal second violin chairs, I build tools and content for <b>Reading Connections Inc.</b>, a Hobart literacy nonprofit that has served more than 9,000 students.</p>
+      <p>Solving real administrative bottlenecks there is what led me to direct modern AI tools to build practical websites, apps and spreadsheets that save organizations hours every week.</p>
+    </div>
+    <ol class="tl">
+      <li><small>Current</small><h3>Founder and AI-powered builder, HireBruce</h3><p>Built and launched 13+ websites, web apps and Google Sheets automations for small businesses, nonprofits, churches and my own products.</p></li>
+      <li><small>Ongoing</small><h3>Board member, instructor and tool builder, Reading Connections Inc. (Hobart, WI)</h3><p>Administrative tools, evaluation trackers, scheduling spreadsheets and digital content for a literacy nonprofit serving 9,000+ students.</p></li>
+      <li class="old"><small>2004 to present</small><h3>Private Suzuki violin instructor and studio owner</h3><p>Registered Suzuki teacher through Book 6. Two decades of clear teaching, parent relationships and reliability.</p></li>
+      <li class="old"><small>47 years playing</small><h3>Orchestral violinist</h3><p>Concertmaster, assistant concertmaster and principal second violin in local symphony orchestras.</p></li>
+      <li class="old"><small>Kindle</small><h3>Published author</h3><p><i>No More Practice Wars</i>, a practice guide for music families. More books in progress.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--bluebg);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.contact .lead{color:#dfe6ff}
+.cbox{background:#fff;color:#0f1424;border-radius:20px;padding:clamp(22px,3vw,34px)}
+.cbox h3{font-size:22px}
+.cbox p{color:#3f4760;margin:8px 0 18px;font-size:16px}
+.em{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.em code{font:700 clamp(18px,2vw,22px) Inter,sans-serif;background:#eef2ff;padding:12px 16px;border-radius:12px;overflow-wrap:anywhere}
+.cbox .btn.ghost{color:#0f1424;border-color:#0f1424}
+.cbox .btn.ghost:hover{background:#eef2ff}
+.cbox .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.cbox .loc{margin-top:18px;padding-top:16px;border-top:1px solid #dde3f3;font-size:15px;color:#3f4760}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Start a conversation</h2>
+      <p class="lead">Introduced by a mutual friend, or wondering whether I could help your team? Send me a quick note. I reply personally, usually within one business day.</p>
+    </div>
+    <div class="cbox">
+      <h3>Contact me through HireBruce.com</h3>
+      <p>Visit my website and send me a message there. Tell me about your team, what's slowing things down or a role you have in mind.</p>
+      <div class="links">
+        <a class="btn" href="https://hirebruce.com">Visit HireBruce.com</a>
+      </div>
+      <div class="loc">Green Bay / Hobart, Wisconsin, and remote</div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#0a0d18;color:#aab3cc;font-size:14px;padding:24px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+footer a{color:#dfe6ff;text-decoration:none;margin-left:16px}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Bruce Bowers · Green Bay / Hobart, WI and remote</span>
+    <span><a href="#what-i-do">What I do</a><a href="#examples">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></span>
+  </div>
+</footer>
+
+<style>
+dialog{border:0;padding:0;border-radius:20px;width:min(940px,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(8,12,30,.7)}
+.dh{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;padding:16px 22px;background:var(--card);border-bottom:1px solid var(--line)}
+.dh h3{font-size:22px;flex:1}
+.dh button{width:44px;height:44px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+.db{padding:22px}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:start}
+.shots .ph2{background:#1b2238;border-radius:20px;padding:6px}
+.shots .ph2 img{border-radius:15px;width:100%;background:#fff}
+.story{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:22px}
+.story h4{font-size:15px;color:var(--blue)}
+.story p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.dfoot{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+@media(max-width:600px){.shots{grid-template-columns:minmax(0,1fr) 92px}}
+</style>
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="dh"><span class="cat" id="dCat"></span><h3 id="dTitle"></h3><button type="button" id="dClose" aria-label="Close">×</button></div>
+  <div class="db">
+    <div class="shots">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span id="dDom"></span></div><img id="dImg" alt=""></div>
+      <div class="ph2"><img id="dPh" alt=""></div>
+    </div>
+    <div class="story">
+      <div><h4>The real-world problem</h4><p id="dProb"></p></div>
+      <div><h4>What I built, directing AI</h4><p id="dBuilt"></p></div>
+      <div><h4>Why it matters to a business</h4><p id="dWhy"></p></div>
+    </div>
+    <div class="dfoot" id="dFoot"></div>
+  </div>
+</dialog>
+
+<style>
+@media print{
+  @page{size:letter;margin:.45in .5in}
+  body{font-size:10pt;background:#fff;color:#000}
+  nav,.collage,.filters,.acts,.shotnote,dialog,footer,.hero .row,#contact .links,.proj .frame{display:none!important}
+  .band{padding:10pt 0!important;background:#fff!important;color:#000!important}
+  h2{font-size:14pt;border-bottom:1.5pt solid #1240e0;padding-bottom:3pt}
+  .hero .wrap,.bg .wrap,.contact .wrap{display:block}
+  .grid{grid-template-columns:1fr 1fr;gap:8pt}
+  .proj{break-inside:avoid;border:1px solid #ccc}
+  .proj h3{font-size:11pt}.proj p{font-size:9pt}
+  .cbox{border:1px solid #ccc}
+  .contact .lead{color:#333}
+}
+</style>
+
+<script>
+{
+const CAPS=[
+['<svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg>','Clean, fast business websites','Modern, mobile-friendly sites moved off slow builders, connected to custom domains and easy for non-technical staff to keep current.'],
+['<svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4M9 7h6M9 11h6"/></svg>','Everyday web apps and calculators','Quote calculators, emergency kits, reminder apps and team utilities that open in any phone or computer browser with nothing to install.'],
+['<svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>','Google Sheets workflows and automations','Forms that log straight to organized spreadsheets, instant email lead alerts, volunteer-managed calendars and scheduling trackers with no monthly software fees.'],
+['<svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>','Professional PDFs, guides and narrated videos','Print-ready handouts, training workbooks, staff manuals and clear narrated explainer videos built from your existing notes and processes.']
+];
+document.getElementById('caps').innerHTML=CAPS.map(c=>'<article><div class="ic">'+c[0]+'</div><h3>'+c[1]+'</h3><p>'+c[2]+'</p></article>').join('');
+
+const P=[
+{id:'greenbayautism',cat:'Websites',t:'Green Bay Autism Respite Care',url:'https://greenbayautism.com',dom:'greenbayautism.com',
+s:'Full website redesign connecting NE Wisconsin families of children and young adults with autism to trusted caregivers. Moved off Wix onto fast, modern hosting with its own domain.',
+p:'Families and caseworkers looking for 24/7 autism respite care needed clear, reassuring answers fast, without fighting a slow, outdated Wix site.',
+b:'Directed AI to rebuild the whole site with a calm layout, a clear 24/7 contact bar, service-area coverage and a straightforward caregiver request form.',
+w:'Shows how quickly I can modernize a real service organization\'s online presence so customers find answers and reach out right away.'},
+{id:'covenantlife',cat:'Websites',t:'Covenant Life Presbyterian Church',url:'https://covenantlifeopc.com',dom:'covenantlifeopc.com',
+s:'Warm church website in Shawano, WI with service times, sermons, events and directions. Volunteers update the calendar and announcements from a Google Sheet with no code.',
+p:'Church volunteers needed to post weekly sermons, events and announcements without ever logging into a complicated website dashboard.',
+b:'Directed AI to build a welcoming site with clear Sunday schedule cards, connected to a Google Sheet so volunteers type updates into a normal spreadsheet.',
+w:'Proves I design workflows around real, non-technical team members so updates actually stay current every week.'},
+{id:'wequiock',cat:'Websites',t:'Wequiock Presbyterian Church',url:'https://wequiockchurch.com',dom:'wequiockchurch.com',
+s:'Green Bay area church website with a calendar, announcements, newsletter and photo pages updated from a simple spreadsheet, plus a Listen button that reads the page aloud.',
+p:'A small congregation needed an accessible, easy-to-read website with weekly updates that older visitors could also listen to.',
+b:'Directed AI to build a clean site powered by a simple spreadsheet, with a one-tap Listen button that reads each page aloud.',
+w:'Demonstrates practical accessibility thinking and low-maintenance design tailored to the people actually using the site.'},
+{id:'suzukiacademy',cat:'Websites',t:'Suzuki Music Academy of Green Bay',url:null,dom:'Redesign concept',
+s:'Website redesign for a nonprofit Suzuki violin school showing the teaching method, teachers, performances, FAQs and a lesson request form.',
+p:'Parents exploring music lessons for young children have many questions about how the Suzuki method works and whether openings exist.',
+b:'Directed AI to design a warm, clear site highlighting the school\'s history, faculty, common questions and a simple lesson request form.',
+w:'Shows clear storytelling and structured information that turns curious visitors into confident inquiries.'},
+{id:'hirebruce',cat:'Websites',t:'HireBruce.com',url:'https://hirebruce.com',dom:'hirebruce.com',
+s:'My business hub, with plain-English service explanations, an interactive time-savings calculator, project examples and a free website preview form.',
+p:'Small business owners rarely realize how much repetitive weekly busywork costs them, and they are tired of tech jargon.',
+b:'Directed AI to build a plain-English hub with an interactive time-savings calculator and a simple preview request workflow.',
+w:'Demonstrates clear business communication and turning everyday operational pain points into an engaging web experience.'},
+{id:'quoteready',cat:'Automations and tools',t:'QuoteReady',url:'https://tryquoteready.com',dom:'tryquoteready.com',
+s:'Instant website price calculator for home-service businesses in six industries. Customers see an estimate in 60 seconds, and the owner gets an email alert and the lead logged in their own Google Sheet.',
+p:'Home-service businesses lose hot leads when customers wait hours for a ballpark price, yet quoting software charges steep monthly fees.',
+b:'Directed AI to build a 60-second estimate calculator backed by Google Sheets and instant email alerts, with no monthly software fees.',
+w:'Shows how I can turn a standard Google Sheet into a fast lead-capture and pricing tool for a real business.'},
+{id:'giftreminders',cat:'Web apps',t:'Gift Reminders',url:'https://weekaheadgifts.com',dom:'weekaheadgifts.com',
+s:'Automated birthday and anniversary reminders emailed a week or more ahead, with gift ideas picked for each person. No passwords or last names needed.',
+p:'People remember birthdays too late to order a thoughtful gift, but they hate creating yet another password-protected account.',
+b:'Directed AI to build a clean three-step sign-up that automatically sends timely reminder emails with tailored gift ideas.',
+w:'Proves I can design frictionless customer experiences and automated email workflows that run reliably on their own.'},
+{id:'lostpetkit',cat:'Web apps',t:'Lost Pet Kit',url:'https://bringpethome.com',dom:'bringpethome.com',
+s:'Free 60-second emergency kit for missing pets: printable flyers in six formats (English and Spanish), a ready-to-post social graphic, checklists and shelter contacts. No account needed.',
+p:'When a pet goes missing, panicked owners waste precious time designing flyers, looking up shelters and writing social posts.',
+b:'Directed AI to build a fast, privacy-first tool that makes six printable flyer formats, social posts and action checklists in 60 seconds.',
+w:'Shows empathy, crisis-ready clarity and the ability to have AI produce multi-format printable documents automatically.'},
+{id:'fridgepaper',cat:'Websites',t:'FridgePaper',url:'https://fridgepaper.co',dom:'fridgepaper.co',
+s:'One-click printable meal planners, chore charts, budgets and cleaning schedules, plus simple household math tools and a weekly Fridge Sheet for families.',
+p:'Busy families want clean, practical printables they can stick on the fridge without paywalls or cluttered blogs.',
+b:'Directed AI to build a fast library of one-click printables, simple household calculators and a weekly Fridge Sheet.',
+w:'Demonstrates strong layout taste, printable document design and the discipline to organize a large content library.'},
+{id:'violinscales',cat:'Guides and publishing',t:'100 Violin Scales',url:'https://freeviolinscales.com',dom:'freeviolinscales.com',
+s:'Free online scale and bowing workbook covering positions one through five, with clear notation, a metronome play-along, warm-ups and a saved progress tracker.',
+p:'Intermediate violin students need structured, readable scale practice with clear fingerings, bowings and a simple way to track progress.',
+b:'Directed AI to build a complete 100-scale digital workbook with 36 bowing patterns, a metronome play-along and an on-device progress tracker.',
+w:'Proves I can turn deep subject knowledge into structured, interactive training manuals and learning portals.'},
+{id:'labofone',cat:'Web apps',t:'Lab of One',url:null,dom:'Finished web app',
+s:'Twenty-five research-based self-improvement experiments. Visitors rate themselves before and after trying a habit to see what actually works, privately on their own device.',
+p:'Self-help advice makes big promises, but people have no simple way to test whether a habit actually improves their mood or focus.',
+b:'Directed AI to build a clean three-step experiment tracker and a personal Lab Report chart that keeps all data on the user\'s device.',
+w:'Shows clear data-visualization instincts and turning abstract ideas into simple, measurable tracking tools.'},
+{id:'holdouttrivia',cat:'Web apps',t:'Holdout Trivia',url:'https://holdouttrivia.com',dom:'holdouttrivia.com',
+s:'Streak trivia game with endless runs, a Daily 10 challenge, leaderboards and beat-my-score share links. No sign-up required.',
+p:'Most browser trivia games are bogged down by ads, logins and slow menus.',
+b:'Directed AI to build a quick, no-sign-up streak trivia game with a Daily 10 mode, leaderboards and shareable challenge links.',
+w:'Demonstrates persistence and polish: iterating until an interactive app feels fast and effortless.'},
+{id:'singtonotes',cat:'Web apps',t:'Sing to Notes',url:null,dom:'Finished web app',
+s:'Sing or play into a phone or computer and the app writes down the notes, the rhythm and syllable-matched lyrics.',
+p:'Musicians often have a melody in their head and want to capture the notes, tempo and words right away without studio software.',
+b:'Directed AI to build a browser microphone tool with singing and playing modes, tempo detection and syllable-splitting lyrics.',
+w:'Shows creative problem-solving and pushing modern AI tools to build genuinely useful specialized utilities.'}
+];
+const frame=(p,lazy)=>'<div class="frame"><div class="bar"><i></i><i></i><i></i><span>'+p.dom+'</span>'+(p.url?'<span class="live">LIVE</span>':'')+'</div><img src="images/'+p.id+'.jpg" alt="Screenshot of '+p.t+'"'+(lazy?' loading="lazy"':'')+'></div>';
+const cats=['All','Websites','Web apps','Automations and tools','Guides and publishing'];
+let f='All';
+const fe=document.getElementById('filters'),ge=document.getElementById('grid');
+function draw(){
+  fe.innerHTML=cats.map(c=>'<button type="button" id="f-'+c.replace(/\W+/g,'-').toLowerCase()+'" data-c="'+c+'" aria-pressed="'+(c===f)+'">'+c+'<span>'+(c==='All'?P.length:P.filter(p=>p.cat===c).length)+'</span></button>').join('');
+  ge.innerHTML=P.filter(p=>f==='All'||p.cat===f).map((p,i)=>'<article class="proj">'+frame(p,i>2)+'<div class="pb"><span class="cat">'+p.cat+'</span><h3>'+p.t+'</h3><p>'+p.s+'</p><div class="acts"><button type="button" data-id="'+p.id+'">Read the story</button>'+(p.url?'<a href="'+p.url+'">Visit '+p.dom+'</a>':'')+'</div></div></article>').join('');
+}
+draw();
+fe.addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.c;draw()}});
+const dlg=document.getElementById('dlg');
+ge.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const p=P.find(x=>x.id===b.dataset.id);
+  document.getElementById('dCat').textContent=p.cat;document.getElementById('dTitle').textContent=p.t;document.getElementById('dDom').textContent=p.dom;
+  const im=document.getElementById('dImg');im.src='images/'+p.id+'.jpg';im.alt='Computer screenshot of '+p.t;
+  const ph=document.getElementById('dPh');ph.src='images/'+p.id+'-phone.jpg';ph.alt='Phone screenshot of '+p.t;
+  document.getElementById('dProb').textContent=p.p;document.getElementById('dBuilt').textContent=p.b;document.getElementById('dWhy').textContent=p.w;
+  document.getElementById('dFoot').innerHTML=p.url?'<a class="btn" href="'+p.url+'">Visit '+p.dom+'</a>':'<a class="btn" href="#contact" id="dAsk">Ask Bruce about this project</a>';
+  const ask=document.getElementById('dAsk');if(ask)ask.addEventListener('click',()=>dlg.close());
+  try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}
+});
+document.getElementById('dClose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+
+let framed=true;try{framed=window.self!==window.top}catch(err){}
+const pb=document.getElementById('printBtn');
+if(!framed){pb.hidden=false;pb.addEventListener('click',()=>window.print())}
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
