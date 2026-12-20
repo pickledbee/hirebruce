@@ -23,15 +23,16 @@
 <style>
 :root {
   /* Layout idea: same night-sky header as the homepage, then a calm reading page: an article index of cards, followed by long-form articles at a comfortable reading width. */
-  --night: #0a1424;
-  --night-2: #12223a;
+  --night: #060c5a;
+  --night-2: #0b1680;
   --ink: #101a29;
   --muted: #566476;
   --paper: #f3f5f8;
   --white: #ffffff;
   --line: #e1e6ec;
-  --amber: #f6a623;
-  --coral: #ff6a4d;
+  --amber: #d4ff1f;
+  --royal: #0a14c8;
+  --coral: #8cf03a;
   --teal: #17b3a3;
   --blue: #2f74e0;
   --display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
@@ -46,10 +47,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--amber); outline
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
 @media (max-width: 420px) { .wrap { padding: 0 16px; } }
 h1, h2, h3 { font-family: var(--display); letter-spacing: -0.02em; text-wrap: balance; }
-.grad { background: linear-gradient(100deg, var(--amber), var(--coral) 55%, #ff4f8b); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.grad { background: linear-gradient(100deg, var(--amber), var(--coral) 55%, #3ee6c1); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* Nav */
-.nav { position: sticky; top: 0; z-index: 50; background: rgba(10,20,36,0.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.08); color: #fff; }
+.nav { position: sticky; top: 0; z-index: 50; background: rgba(6,12,90,0.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.08); color: #fff; }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
 .brand { font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: -0.03em; text-decoration: none; display: flex; align-items: center; gap: 10px; }
 .brand-logo { width: 36px; height: 36px; display: block; }
@@ -66,7 +67,7 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: -0.02em; text-wrap: ba
 
 /* Header */
 .top { position: relative; overflow: hidden; background: var(--night); color: #fff; padding: 72px 0 64px; }
-.top::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 80% at 10% 10%, rgba(246,166,35,0.35), transparent 60%), radial-gradient(50% 70% at 90% 20%, rgba(255,106,77,0.3), transparent 60%), radial-gradient(60% 80% at 60% 110%, rgba(23,179,163,0.3), transparent 60%); pointer-events: none; }
+.top::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 80% at 10% 10%, rgba(212,255,31,0.35), transparent 60%), radial-gradient(50% 70% at 90% 20%, rgba(140,240,58,0.3), transparent 60%), radial-gradient(60% 80% at 60% 110%, rgba(23,179,163,0.3), transparent 60%); pointer-events: none; }
 .top .wrap { position: relative; }
 .kicker { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--amber); }
 .top h1 { font-weight: 800; font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1; margin: 10px 0 18px; letter-spacing: -0.035em; }
@@ -105,17 +106,25 @@ article:nth-of-type(odd) .callout { background: var(--white); }
 .btn { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 700; padding: 13px 22px; border-radius: 12px; background: linear-gradient(100deg, var(--amber), var(--coral)); color: var(--night); white-space: nowrap; }
 .back { display: inline-block; margin-top: 18px; font-size: 0.9rem; font-weight: 600; color: var(--muted); }
 
-footer { background: #060d18; color: rgba(255,255,255,0.55); padding: 22px 0; font-size: 0.85rem; }
+footer { background: #040844; color: rgba(255,255,255,0.55); padding: 22px 0; font-size: 0.85rem; }
 footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
 footer a { color: rgba(255,255,255,0.75); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
+
+/* ---------- New brand colors (royal blue + lime, matches the toggle-switch logo) ---------- */
+.brand-wordmark { height: 30px; width: auto; display: block; }
+@media (max-width: 420px) { .brand-wordmark { height: 24px; } }
+.lessons, .how, .easy, .who, .pricing { --c: var(--royal); }
+.price li::before { background: var(--royal); }
+.work-sec .icon, .ref .icon, .icon[style*="--amber"] { color: var(--night); }
+.alt .grad, .about .grad { background-image: linear-gradient(100deg, var(--royal), #1f8f3a); }
 </style>
 </head>
 <body>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="index.html"><img class="brand-logo" src="icon.svg" alt="" width="36" height="36">HireBruce.com</a>
+    <a class="brand" href="index.html"><img class="brand-wordmark" src="brand/hb-wordmark-nav.svg" alt="HireBruce.com" width="304" height="30"></a>
     <ul>
       <li class="hide-sm"><a href="index.html#who">Who I Help</a></li>
       <li class="hide-sm"><a href="index.html#business">Services</a></li>
@@ -138,10 +147,10 @@ footer a { color: rgba(255,255,255,0.75); }
 <section class="index" aria-label="All articles">
   <div class="wrap">
     <div class="cards">
-      <a class="card" style="--c:#ff6a4d" href="#smart-tools"><span class="tag">Getting started <span class="mins">5 min read</span></span><h2>How I Use Smart Tools So You Don't Have To</h2><p>You don't have to become a tech expert to get the benefits. You just need someone who speaks both languages.</p><span class="go">Read article &rarr;</span></a>
+      <a class="card" style="--c:#0a14c8" href="#smart-tools"><span class="tag">Getting started <span class="mins">5 min read</span></span><h2>How I Use Smart Tools So You Don't Have To</h2><p>You don't have to become a tech expert to get the benefits. You just need someone who speaks both languages.</p><span class="go">Read article &rarr;</span></a>
       <a class="card" style="--c:#2f74e0" href="#stop-by-hand"><span class="tag">Small business <span class="mins">6 min read</span></span><h2>7 Tasks Every Small Business Should Stop Doing by Hand</h2><p>If you do it every week and it follows the same steps, it's a good candidate to run on its own.</p><span class="go">Read article &rarr;</span></a>
       <a class="card" style="--c:#17b3a3" href="#busywork-math"><span class="tag">Time and money <span class="mins">4 min read</span></span><h2>How Much Is Busywork Really Costing You? A Simple Math Check</h2><p>Three hours a week doesn't sound like much until you multiply it by 52.</p><span class="go">Read article &rarr;</span></a>
-      <a class="card" style="--c:#f6a623" href="#google-sheets"><span class="tag">Tools <span class="mins">6 min read</span></span><h2>Google Sheets Can Run More of Your Business Than You Think</h2><p>The spreadsheet you already use can send emails, set reminders and build reports for you.</p><span class="go">Read article &rarr;</span></a>
+      <a class="card" style="--c:#1f8f3a" href="#google-sheets"><span class="tag">Tools <span class="mins">6 min read</span></span><h2>Google Sheets Can Run More of Your Business Than You Think</h2><p>The spreadsheet you already use can send emails, set reminders and build reports for you.</p><span class="go">Read article &rarr;</span></a>
       <a class="card" style="--c:#0f9b8c" href="#website-works"><span class="tag">Cleaning and landscaping <span class="mins">5 min read</span></span><h2>Your Website Should Work While You're on the Job</h2><p>Missed calls are missed jobs. Here's how a simple quote form keeps the work coming in.</p><span class="go">Read article &rarr;</span></a>
       <a class="card" style="--c:#9b5cf6" href="#tutoring-schedule"><span class="tag">Tutoring centers <span class="mins">5 min read</span></span><h2>Ending the Schedule-Change Text Chaos at Your Tutoring Center</h2><p>How to stop being the human switchboard for every reschedule, absence and payment.</p><span class="go">Read article &rarr;</span></a>
       <a class="card" style="--c:#c2410c" href="#nonprofit-report"><span class="tag">Nonprofits <span class="mins">5 min read</span></span><h2>Nonprofits: Stop Building the Same Report Every Month</h2><p>When your information lives in one place, the report can build itself.</p><span class="go">Read article &rarr;</span></a>
@@ -149,7 +158,7 @@ footer a { color: rgba(255,255,255,0.75); }
   </div>
 </section>
 
-<article id="smart-tools" style="--c:#ff6a4d">
+<article id="smart-tools" style="--c:#0a14c8">
   <div class="read">
     <div class="tag">Getting started</div>
     <h2>How I Use Smart Tools So You Don't Have To</h2>
@@ -258,7 +267,7 @@ footer a { color: rgba(255,255,255,0.75); }
   </div>
 </article>
 
-<article id="google-sheets" style="--c:#f6a623">
+<article id="google-sheets" style="--c:#1f8f3a">
   <div class="read">
     <div class="tag">Tools</div>
     <h2>Google Sheets Can Run More of Your Business Than You Think</h2>
@@ -396,7 +405,7 @@ footer a { color: rgba(255,255,255,0.75); }
 
 <footer>
   <div class="wrap">
-    <img src="brand/hb-logo-horizontal.svg" alt="Hire Bruce. Your time-saving tech guy" width="186" height="48" style="display:block;width:186px;height:auto;flex-basis:100%;max-width:186px;margin-bottom:6px">
+    <img src="brand/hb-logo-horizontal.svg" alt="Hire Bruce. Your time-saving tech guy" width="186" height="34" style="display:block;width:186px;height:auto;flex-basis:100%;max-width:186px;margin-bottom:6px">
     <div>HireBruce.com &middot; Your time-saving tech guy, without the tech talk</div>
     <div><a href="index.html">Home</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="index.html#request">Free consultation</a></div>
   </div>
